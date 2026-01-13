@@ -25,5 +25,5 @@
 
 📩 **Contact Me**
 - Email: sarahabrar.09@gmail.com
-- LinkedIn:linkedin.com/in/sarah-abrar-a844053a1
+- LinkedIn: linkedin.com/in/sarah-abrar-a844053a1
 
